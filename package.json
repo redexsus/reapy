@@ -430,7 +430,7 @@
     "canonicalize": "5.1.0",
     "cborg": "7.0.0",
     "cross-spawn": "8.0.0",
-    "diff": "9.0.0",
+    "diff": "10.0.1",
     "evmole": "0.10.1",
     "graphql": "17.1.0",
     "har-schema": "2.0.0",
